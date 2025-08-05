@@ -1,4 +1,6 @@
-## Hi there 👋
+## 👋 Hi there, I'm Teo Pyrkov
+
+I'm a developer passionate about **data analysis**, and **mathematical modeling**. I love exploring the intersection of art and science through computational approaches.
 
 <!--
 **teopyrkov/teopyrkov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
